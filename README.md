@@ -21,6 +21,28 @@ menggagalkannya.
 
 ## Isi
 
+Skill itu seperti buku resep yang dibaca Claude sebelum bekerja. Kamu cukup
+bilang maunya apa, Claude yang mengikuti resepnya. Tidak ada yang diposting
+otomatis: Claude menulis, kamu yang memposting.
+
+| Skill | Gampangnya | Pakai kalau |
+| --- | --- | --- |
+| `threads-post` | Menulis satu postingan sampai siap tempel: kalimat pembuka, isi, dan satu ajakan di akhir. | Kamu punya ide dan mau langsung posting. |
+| `threads-utas` | Memecah cerita panjang jadi beberapa postingan yang nyambung. | Idemu nggak muat di satu postingan (batasnya 500 karakter). |
+| `threads-album` | Menyusun postingan bergambar yang bisa digeser: gambar mana duluan, tulisan apa di tiap gambar. | Kamu punya screenshot, foto sebelum sesudah, atau video pendek. |
+| `threads-hook` | Membuatkan kalimat pertama yang bikin orang berhenti scroll, lalu menilai mana yang paling kuat. | Kamu bingung mau buka postingan pakai kalimat apa. |
+| `threads-human` | Merapikan tulisan supaya nggak kerasa buatan AI dan terdengar seperti orang ngobrol. | Sebelum posting apa pun yang ditulis bareng AI. |
+| `threads-viral` | Melihat postingan akun lain di bidangmu yang lagi ramai, lalu mencatat polanya. | Kamu mau tahu konten seperti apa yang lagi laku. |
+| `threads-audit` | Memeriksa postinganmu sendiri: mana yang berhasil, mana yang sepi, dan kenapa. | Akunmu sudah punya 20 postingan atau lebih. |
+| `threads-plan` | Membuat jadwal seminggu: hari apa posting apa, plus 10 akun yang postingannya perlu kamu komentari. | Kamu bingung minggu ini mau posting apa. |
+| `threads-balas` | Membantu menjawab komentar di postinganmu dan menulis komentar di postingan orang lain. | Komentar mulai banyak, atau kamu mau ikut nimbrung. |
+| `threads-dm` | Menulis pesan pribadi yang sopan dan nggak kerasa spam, termasuk ajakan kerja sama. | Kamu mau chat seseorang secara pribadi. |
+| `threads-profil` | Memberi nilai profilmu dari 0 sampai 100, lalu menulis ulang bio dan bagian lain yang lemah. | Banyak yang mampir ke profil tapi nggak follow. |
+| `threads-repurpose` | Mengubah satu video, podcast, atau artikel panjang jadi bahan postingan seminggu. | Kamu sudah punya konten di tempat lain dan mau dipakai lagi. |
+| `threads-rival` | Mencarikan 10 postingan orang lain yang lagi membahas topikmu, supaya kamu komentari dulu sebelum posting. | Kamu mau posting soal satu topik dan ingin orang yang tertarik topik itu kenal kamu lebih dulu. |
+
+### Rincian teknis
+
 | Skill | Untuk apa | Alat |
 | --- | --- | --- |
 | `threads-post` | satu postingan: hook, isi, satu ajakan, satu tag topik, link, polling | `lint_post.py` |
