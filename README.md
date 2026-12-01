@@ -1,6 +1,6 @@
 # threads-skill
 
-12 skill Claude Code untuk menulis, meriset, dan mengaudit konten **Threads**,
+13 skill Claude Code untuk menulis, meriset, dan mengaudit konten **Threads**,
 dalam bahasa Indonesia. Gabungan dua paket skill Instagram yang ditulis ulang
 untuk cara kerja Threads: postingan teks 500 karakter, utas, album, satu tag
 topik, link yang bisa diklik, tanpa Stories.
@@ -32,6 +32,7 @@ menggagalkannya.
 | `threads-audit` | bedah postingan sendiri: kelipatan, sebaran, balasan | |
 | `threads-plan` | rencana mingguan + daftar 10 akun untuk dibalas | |
 | `threads-balas` | sortir dan balas kolom balasan sendiri, balas postingan orang | |
+| `threads-rival` | per topik: akun dan link postingan yang dibalas dulu sebelum posting (5 jangkauan, 3 sejawat, 2 pembeli) | |
 | `threads-dm` | kiriman kata kunci, pesan hangat, ajakan kolaborasi, tindak lanjut | |
 | `threads-profil` | skor profil dari 100 dan tulis ulang bagian yang lemah | |
 | `threads-repurpose` | ubah video, podcast, artikel, postingan platform lain jadi seminggu Threads | |

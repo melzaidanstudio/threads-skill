@@ -1,6 +1,6 @@
 # Buku Contoh threads-skill
 
-### Pola, contoh, dan studi kasus untuk 12 skill
+### Pola, contoh, dan studi kasus untuk 13 skill
 
 Pendamping [PANDUAN.md](PANDUAN.md). Kalau PANDUAN menjelaskan **cara kerja**
 tiap skill, buku ini menunjukkan **cara memakainya**:

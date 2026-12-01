@@ -1,6 +1,6 @@
 # threads-skill Buat yang Nggak Mau Ribet
 
-### Buku panduan santai untuk 12 skill Claude yang bantu kamu nulis, ngukur, dan ngatur konten Threads
+### Buku panduan santai untuk 13 skill Claude yang bantu kamu nulis, ngukur, dan ngatur konten Threads
 
 ---
 
@@ -45,7 +45,7 @@ Kamu punya akun Threads. Kamu pakai Claude. Kamu pengin postinganmu dibaca
 lebih banyak orang, tanpa harus jadi ahli algoritma dan tanpa harus nulis
 kayak robot.
 
-Buku ini menjelaskan cara pakai **threads-skill**, kumpulan 12 skill yang
+Buku ini menjelaskan cara pakai **threads-skill**, kumpulan 13 skill yang
 bikin Claude bisa jadi copywriter, analis, dan perencana konten Threads kamu.
 Nggak perlu dibaca urut. Lompat aja ke bab yang kamu butuhkan.
 
@@ -94,7 +94,7 @@ jalan. Bagian 3 (ngukur) baru berguna setelah kamu punya sekitar 20 postingan.
 
 **Di bab ini:**
 - Apa bedanya Claude biasa dan Claude yang pakai skill
-- 12 skill dalam satu tabel
+- 13 skill dalam satu tabel
 - Aturan main yang berlaku di semua skill
 
 ### Claude biasa vs Claude pakai skill
@@ -112,7 +112,7 @@ langkah, dan alat ukur. Jadi Claude nggak cuma nulis, tapi juga:
 - ngecek batas 500 karakter,
 - dan nolak ngarang angka.
 
-### 12 skill dalam satu tabel
+### 13 skill dalam satu tabel
 
 | Skill | Gampangnya | Pakai saat |
 | --- | --- | --- |
@@ -125,6 +125,7 @@ langkah, dan alat ukur. Jadi Claude nggak cuma nulis, tapi juga:
 | `threads-viral` | mata-mata niche | mau tahu apa yang lagi jalan di akun lain |
 | `threads-plan` | perencana mingguan | bingung mau posting apa minggu ini |
 | `threads-balas` | penjaga kolom balasan | banyak balasan masuk, atau mau balas postingan orang |
+| `threads-rival` | pencari teman ngobrol per topik | mau posting satu topik dan butuh daftar postingan untuk dibalas dulu |
 | `threads-dm` | penulis pesan pribadi | mau DM orang tanpa terkesan spam |
 | `threads-profil` | penata profil | orang mampir tapi nggak follow |
 | `threads-repurpose` | tukang daur ulang | punya video, podcast, atau artikel panjang |
@@ -745,6 +746,26 @@ yang berbeda, plus saran mana yang dikirim.
 
 Jangan pernah dibuka dengan: "Mantap", "Setuju banget", "Daging", "Keren".
 Dan jangan pernah jualan di balasan orang.
+
+### Sebelum posting satu topik: threads-rival
+
+Mau posting soal satu topik? Panggil dulu:
+
+```text
+/threads-skill:threads-rival tentang muse AI
+```
+
+Claude mencari postingan Threads yang sedang membahas topik itu, lalu
+menyusun 10 postingan untuk dibalas: 5 jangkauan, 3 sejawat, 2 pembeli. Tiap
+baris ada link postingan, umur, jumlah balasan, dan sudut balasan. Yang
+dipilih cuma postingan segar (di bawah 24 sampai 48 jam) dengan balasan
+masih sedikit, dari akun paling besar 10x ukuran akunmu.
+
+Balas 20 sampai 30 menit sebelum kamu posting. Orang yang baca balasanmu soal
+topik itu adalah orang yang paling mungkin baca postinganmu soal topik yang
+sama.
+
+> 📌 **INGAT**: skill ini cuma membaca. Kamu yang buka link dan membalas.
 
 ---
 
